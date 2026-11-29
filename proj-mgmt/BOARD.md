@@ -1,6 +1,6 @@
 # Board
 
-_Last updated with the shared Life engine (S03.21.1) and the Playwright 1.63 upgrade (B-026 closed)._
+_Last updated with session memory and the `/resume-work` and `/wrap-up` skills (F06.7). Next: S03.21.2._
 
 ## Epics
 

@@ -23,3 +23,5 @@ semantic code navigation, task-specific agents and skills, and fast feedback.
 - [ ] F06.5 — Storybook (or Ladle) for visualizations and controls
 - [ ] F06.6 — Commit the Serena-generated `.serena/project.yml` and project memories after first
       activation on a developer machine
+- [x] [F06.7 — Session memory and resume/wrap-up commands](../features/F06.7-session-memory.md)
+      (`memory/`, `/resume-work`, `/wrap-up`)

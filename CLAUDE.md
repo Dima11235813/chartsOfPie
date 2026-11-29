@@ -5,6 +5,10 @@ connect — starting with the digits of π, then scales/modes, Fibonacci and oth
 eventually saved/shared compositions on a full-stack, mobile/tablet/desktop app.
 The long-term plan lives in [`proj-mgmt/ROADMAP.md`](proj-mgmt/ROADMAP.md).
 
+**Starting a session?** Run **`/resume-work`**: it reads [`memory/`](memory/INDEX.md) (hand-off,
+owner preferences, decisions, gotchas) and `proj-mgmt/BOARD.md`, checks open PRs and CI, and picks
+the next unit of work. Before stopping, run **`/wrap-up`** so the next session can continue.
+
 ## Repository map
 
 | Path                                 | What it is                                                                                                                                            |
@@ -29,6 +33,7 @@ The long-term plan lives in [`proj-mgmt/ROADMAP.md`](proj-mgmt/ROADMAP.md).
 | `apps/web/scripts/`                  | Listening harness (`render-presets.spec.ts`, `npm run audio:render`)                                                                                  |
 | `legacy/simpleHtml/`                 | The original 2019 app, kept read-only as the behavioural reference                                                                                    |
 | `proj-mgmt/`                         | Epics, features, stories, tasks, bugs, research — **keep it up to date**                                                                              |
+| `memory/`                            | Session memory: hand-off and next unit, owner preferences, decisions, gotchas, history (index: `memory/INDEX.md`)                                     |
 | `docs/`                              | Inspiration images and notes                                                                                                                          |
 
 ## Commands (run from the repo root)
@@ -85,7 +90,8 @@ at the same time (a concurrent build makes every browser test fail within millis
 
 - Subagents in `.claude/agents/`: `music-theory-expert`, `visualization-engineer`,
   `regression-guardian`, `product-steward`.
-- Skills in `.claude/skills/`: `proj-mgmt`, `add-scale`, `add-visualization`, `verify-parity`.
+- Skills in `.claude/skills/`: `resume-work` (start of session), `wrap-up` (end of session),
+  `proj-mgmt`, `add-scale`, `add-visualization`, `verify-parity`.
 - `.mcp.json` registers the [Serena](https://github.com/oraios/serena) MCP server for semantic,
   symbol-level code navigation and editing. Requires [`uv`](https://docs.astral.sh/uv/)
   (`uvx` on PATH). Prefer Serena's symbol tools (`find_symbol`, `find_referencing_symbols`,
